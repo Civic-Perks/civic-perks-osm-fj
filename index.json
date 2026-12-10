@@ -1,0 +1,50 @@
+{
+ "schema": "civic-perks.osm-places/country/2/index",
+ "country": {
+  "iso": "FJ",
+  "name": "Fiji"
+ },
+ "at": "2026-12-09T21:03:27Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 13595,
+ "parts": [
+  {
+   "file": "places/part-0001.json",
+   "count": 12739,
+   "bytes": 899796,
+   "south": -23.9402,
+   "north": -16.7056
+  },
+  {
+   "file": "places/part-0002.json",
+   "count": 856,
+   "bytes": 67409,
+   "south": -16.7032,
+   "north": -12.4655
+  }
+ ],
+ "bytes": 967205,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind]",
+ "cities": {
+  "row": "[id, lat, lon, name, kind]",
+  "kinds": "city, town, village, hamlet, isolated_dwelling, locality, farm, allotments, borough, suburb, quarter, neighbourhood, city_block, plot",
+  "count": 629,
+  "parts": [
+   {
+    "file": "cities/part-0001.json",
+    "count": 629,
+    "bytes": 42699,
+    "south": -20.6637,
+    "north": -12.4805
+   }
+  ],
+  "bytes": 42699
+ },
+ "repository": "civic-perks-osm-fj",
+ "repositoryOf": 1,
+ "repositoryIndex": 1,
+ "cells": 1808
+}
